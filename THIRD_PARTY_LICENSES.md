@@ -60,4 +60,4 @@ The following tools are utilized exclusively for offline automated testing, code
 | `INV-LOCAL-07` | **CSV Formula Shield** | Neutralizes spreadsheet formula injection by prepending a single quote (`'`) to values starting with `=`, `+`, `-`, `@`, or `|` (including BOM/zero-width prefixes). |
 | `INV-LOCAL-08` | **Monotonic Sequence Integrity** | Assigns monotonic daily receipt numbers (`B-YYYYMMDD-XXX`) that are never reused. |
 | `INV-LOCAL-09` | **Standard Library Core** | Zero third-party runtime dependencies; standard library Python 3.10+ only. |
-| `INV-LOCAL-10` | **Security SLA** | Binding 48-hour response SLA, 5-business-day triage, and 30-calendar-day remediation target for security disclosures. |
+| `INV-LOCAL-10` | **Security response targets** | Best-effort 48-hour response, 5-business-day triage, and 30-calendar-day remediation target for security disclosures (no contractual SLA). |

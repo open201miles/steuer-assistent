@@ -21,21 +21,18 @@
 
 We take the security and privacy of user financial records seriously. If you identify a security vulnerability or privacy violation, please report it through private disclosure channels rather than public issues.
 
-### Primary Active Disclosure Channel (Direct Email)
-Send an encrypted or direct email report to:
-- **Project Security:** `security@ellmos.ai`
-- **Umbrella Security:** `security@open-bricks.org`
-- **Maintainer Escalation:** `lukas@open-bricks.org` / `support@lukasgeiger.com`
+### Reporting Channel
+- **GitHub Private Vulnerability Reporting:** [New repository security advisory](https://github.com/open201miles/steuer-assistent/security/advisories/new) *(Note: Private Vulnerability Reporting is currently `enabled: false` on this repository, so the link may show no reporting form.)*
+- **Fallback while that form is not enabled:** open a [detail-free security contact request](https://github.com/open201miles/steuer-assistent/issues/new?title=Security%20contact%20request) that contains only the words "Security contact request" - no vulnerability details, logs, paths or data. A maintainer will then arrange a private channel.
+- There is currently no monitored security mailbox; please do not report by e-mail.
 
-### GitHub Security Advisories Status
-- Repository advisory endpoint: [GitHub Private Vulnerability Reporting](https://github.com/open201miles/steuer-assistent/security/advisories/new) *(Note: GitHub Private Vulnerability Reporting is currently `enabled: false` on this repository; please use the direct email contacts above until organization-level PVR is enabled).*
+### Response Targets (best effort — INV-LOCAL-10)
+These are best-effort targets, not a contractual guarantee:
+- **Initial Response:** We aim to acknowledge receipt of your report within **48 hours**.
+- **Triage & Severity Assessment:** We aim to assess and update you within **5 business days**.
+- **Remediation Target:** We aim to fix confirmed security vulnerabilities within **30 calendar days**, followed by coordinated disclosure crediting the reporter (if desired).
 
-### Response Service Level Agreement (SLA — INV-LOCAL-10)
-- **Initial Response:** Within **48 hours** acknowledging receipt of your report.
-- **Triage & Severity Assessment:** Within **5 business days** with status update.
-- **Remediation Target:** Within **30 calendar days** for confirmed security vulnerabilities, followed by coordinated disclosure crediting the reporter (if desired).
-
-Please include reproduction steps, affected environment/version, and an assessment of the security impact. Please do not open public GitHub issues for security vulnerabilities.
+In the private channel, please include reproduction steps, affected environment/version, and an assessment of the security impact. Please do not open public GitHub issues for security vulnerabilities.
 
 ---
 
@@ -54,13 +51,12 @@ Please include reproduction steps, affected environment/version, and an assessme
 
 Bitte melden Sie Sicherheitslücken oder Datenschutzverstöße **nicht** über öffentliche GitHub-Issues, sondern vertraulich über unsere privaten Meldewege:
 
-1. **Primärer aktiver Meldeweg (E-Mail):**
-   - **Projekt-Sicherheit:** `security@ellmos.ai`
-   - **Umbrella-Sicherheit:** `security@open-bricks.org`
-   - **Maintainer-Eskalation:** `lukas@open-bricks.org` / `support@lukasgeiger.com`
-2. **GitHub Security Advisories:** [GitHub Private Vulnerability Reporting](https://github.com/open201miles/steuer-assistent/security/advisories/new) *(Hinweis: Private Vulnerability Reporting ist auf diesem Repository derzeit noch deaktiviert [`enabled: false`]; bitte nutzen Sie bis zur Freischaltung die oben genannten E-Mail-Kontakte).*
+1. **GitHub Private Vulnerability Reporting:** [New repository security advisory](https://github.com/open201miles/steuer-assistent/security/advisories/new) *(Hinweis: Private Vulnerability Reporting ist auf diesem Repository derzeit deaktiviert [`enabled: false`]; der Link zeigt dann kein Meldeformular.)*
+2. **Ausweichweg, solange das Formular nicht aktiviert ist:** eine [detailfreie Sicherheitskontakt-Anfrage](https://github.com/open201miles/steuer-assistent/issues/new?title=Security%20contact%20request) eröffnen, die nur die Worte „Security contact request“ enthält - keine Schwachstellendetails, Logs, Pfade oder Daten. Ein Maintainer vereinbart dann einen vertraulichen Kanal.
+3. Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden.
 
-### Verbindliche Reaktions- und Behebungsfristen (SLA — INV-LOCAL-10)
-- **Eingangsbestätigung:** Innerhalb von **48 Stunden** (`48h`).
-- **Triage & Schweregradeinschätzung:** Innerhalb von **5 Werktagen**.
-- **Behebungsziel (Remediation):** Innerhalb von **30 Kalendertagen** für bestätigte Sicherheitslücken inklusive koordinierter Offenlegung.
+### Reaktions- und Behebungsziele (nach bestem Bemühen — INV-LOCAL-10)
+Dies sind Best-Effort-Ziele, keine vertragliche Zusage:
+- **Eingangsbestätigung:** Angestrebt innerhalb von **48 Stunden** (`48h`).
+- **Triage & Schweregradeinschätzung:** Angestrebt innerhalb von **5 Werktagen**.
+- **Behebungsziel (Remediation):** Angestrebt innerhalb von **30 Kalendertagen** für bestätigte Sicherheitslücken inklusive koordinierter Offenlegung.

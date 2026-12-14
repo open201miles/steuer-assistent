@@ -5,6 +5,13 @@ Alle nennenswerten Änderungen an `steuer-assistent`. Format angelehnt an
 
 ## [Unreleased]
 
+### Sicherheitskontakt-Ausweichweg & Badge-Abgleich [2026-12-14]
+
+- **Unzustellbare Meldeadressen entfernt:** `SECURITY.md` (EN/DE), `CODE_OF_CONDUCT.md`, `README.md` und `README_de.md` nennen die nicht mehr erreichbaren `security@`-, Maintainer- und Support-Postfächer nicht mehr. Sicherheitsmeldungen gehen über GitHub Private Vulnerability Reporting; solange dieses Formular nicht aktiviert ist (`enabled: false`), ist ein detailfreies Issue „Security contact request“ der Ausweichweg. Verhaltensmeldungen laufen über ein detailfreies Issue „Conduct contact request“.
+- **Best-Effort statt verbindlicher SLA:** 48h-Reaktion, 5-Werktage-Triage und 30-Kalendertage-Behebung (`INV-LOCAL-10`) sind jetzt als Ziele nach bestem Bemühen formuliert, nicht als vertragliche Zusage (`SECURITY.md`, READMEs, `THIRD_PARTY_LICENSES.md`, `llms.txt`).
+- **Test-Badge:** auf den CI-Stand vom 2026-12-14 gesetzt (64 Tests statt 62).
+- **Vertragstests** prüfen die neuen Meldewege und das Fehlen der toten Adressen. Ältere Changelog-Einträge bleiben unverändert.
+
 ### Sicherheits- & Supply-Chain-Audit [2026-12-06]
 
 - **Kein Löschen fremder Stores bei Startkollision (`CWE-367`):** `connect()` legt eine neue Store-Datei mit `O_EXCL` an und entfernt sie nach einem fehlgeschlagenen Erststart nur noch, wenn dieser Prozess sie selbst erzeugt hat; ein zwischen Prüfung und Anlage von einem zweiten Prozess erzeugter Store bleibt erhalten.
@@ -12,7 +19,7 @@ Alle nennenswerten Änderungen an `steuer-assistent`. Format angelehnt an
 - **Eingabegrenzen, Exponenten-DoS-Schutz & Jahres-Validierung (`CWE-400`, `CWE-704`, `CWE-20`):** `_money_to_cents()` prüft skalare Typen (`bool` explizit abgewiesen), Stringlängen (`<= 64`) und `Decimal.adjusted() <= 16` in `O(1)` vor der Integer-Materialisierung; `add_beleg()` weist gleichzeitige Übergabe von `betrag_eur` und `betrag` ab; `_validate_year()` fängt übergroße Ganzzahlen (`1000..9999`) ohne `OverflowError` sauber ab.
 - **Pfad-Beschränkung, BACH-Isolation & Berechtigungsschutz (`CWE-22`, `CWE-59`, `CWE-732`):** `_require_user_path()` verlangt Pfade strikt unterhalb des Benutzerverzeichnisses (`Path.home()` selbst wird abgewiesen); `_store_path()`, `add_beleg()` und `export_steuerunterlagen()` sperren Symlinks, Verzeichnisse sowie `bach.db`- und `.bach`-Pfade; `SteuerAssistent.__init__` ändert Dateirechte (`0700`) nicht mehr auf vorbestehenden geteilten Elternordnern, und Export-Archive werden mit `0600` angelegt.
 - **Erweiterter CSV-Formel- & Terminal-Escape-Schutz (`CWE-1236`, `CWE-150`):** `_csv_safe()` neutralisiert zusätzlich führende Unicode-Format-/BOM-Präfixe (`\ufeff`, Zero-Width-Zeichen) sowie `|`-Formeln; `_optional_text()`, Kategorien und Belegnummern weisen NUL-, C0-, DEL- und C1-Steuerzeichen (inkl. ANSI/OSC-Escapes) ab, und `list --mit-notiz` gibt mehrzeilige Notizen zeilenbruchsicher aus.
-- **Supply-Chain, PEP 561/639 & Data-Gate:** `.github/dependabot.yml` (`pip` & `github-actions`), PEP-561-Marker `steuer_assistent/py.typed`, `setuptools>=77.0.3` + Wheel-Inhaltsprüfung im CI, Pre-Push-Data-Gate- und Schlüssel-/Token-Ausschlüsse in `.gitignore`, zweisprachige `SECURITY.md` mit 48h/5d/30d-SLA und ehrlichem PVR-Status (`enabled: false`), aktualisiertes `THIRD_PARTY_LICENSES.md` sowie Ausbau der Testsuite auf 62 Tests ergänzt.
+- **Supply-Chain, PEP 561/639 & Data-Gate:** `.github/dependabot.yml` (`pip` & `github-actions`), PEP-561-Marker `steuer_assistent/py.typed`, `setuptools>=77.0.3` + Wheel-Inhaltsprüfung im CI, Pre-Push-Data-Gate- und Schlüssel-/Token-Ausschlüsse in `.gitignore`, zweisprachige `SECURITY.md` mit 48h/5d/30d-SLA und ehrlichem PVR-Status (`enabled: false`), aktualisiertes `THIRD_PARTY_LICENSES.md` sowie Ausbau der Testsuite ergänzt (CI-Stand 2026-12-14: 64 Tests; hier stand zuvor 62).
 
 ### Repository-Hygiene & CI-Matrix-Härtung (Pfad A) [2026-11-05]
 

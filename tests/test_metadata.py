@@ -79,9 +79,14 @@ class MetadataDiscoverabilityContractCase(unittest.TestCase):
         self.assertIn("48 hours", self.security)
         self.assertIn("5 business days", self.security)
         self.assertIn("30 calendar days", self.security)
-        self.assertIn("security@open-bricks.org", self.security)
-        self.assertIn("security@ellmos.ai", self.security)
-        self.assertIn("lukas@open-bricks.org", self.security)
+        self.assertIn("best-effort targets, not a contractual guarantee", self.security)
+        # dead mailboxes (NXDOMAIN / no MX, 2026-12-14) must not come back; PVR plus detail-free fallback instead
+        dead = ("security@ellmos.ai", "security@open-bricks.org", "lukas@open-bricks.org", "support@lukasgeiger.com")
+        for text in (self.security, self.code_of_conduct, self.readme_en, self.readme_de):
+            for address in dead:
+                self.assertNotIn(address, text)
+        self.assertEqual(self.security.count("issues/new?title=Security%20contact%20request"), 2)
+        self.assertEqual(self.code_of_conduct.count("issues/new?title=Conduct%20contact%20request"), 2)
 
     def test_marketing_log_structure(self) -> None:
         self.assertIn("Positionierung & Kernnutzen", self.marketing)
@@ -176,8 +181,8 @@ class MetadataDiscoverabilityContractCase(unittest.TestCase):
         self.assertIn("assets/cli-session-preview.svg", self.readme_de)
 
     def test_badge_and_discoverability_currency(self) -> None:
-        self.assertIn("tests-62%20passed", self.readme_en)
-        self.assertIn("tests-62%20passed", self.readme_de)
+        self.assertIn("tests-64%20passed%20%28CI%202026--12--14%29", self.readme_en)
+        self.assertIn("tests-64%20passed%20%28CI%202026--12--14%29", self.readme_de)
         self.assertIn("checked-2026--12--06", self.readme_en)
         self.assertIn("checked-2026--12--06", self.readme_de)
         self.assertIn("receipt-manager", self.pyproject)
