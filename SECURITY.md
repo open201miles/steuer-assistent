@@ -28,7 +28,7 @@ Send an encrypted or direct email report to:
 - **Maintainer Escalation:** `lukas@open-bricks.org` / `support@lukasgeiger.com`
 
 ### GitHub Security Advisories Status
-- Repository advisory endpoint: [GitHub Private Vulnerability Reporting](https://github.com/ellmos-ai/steuer-assistent/security/advisories/new) *(Note: GitHub Private Vulnerability Reporting is currently `enabled: false` on this repository; please use the direct email contacts above until organization-level PVR is enabled).*
+- Repository advisory endpoint: [GitHub Private Vulnerability Reporting](https://github.com/open201miles/steuer-assistent/security/advisories/new) *(Note: GitHub Private Vulnerability Reporting is currently `enabled: false` on this repository; please use the direct email contacts above until organization-level PVR is enabled).*
 
 ### Response Service Level Agreement (SLA — INV-LOCAL-10)
 - **Initial Response:** Within **48 hours** acknowledging receipt of your report.
@@ -58,7 +58,7 @@ Bitte melden Sie Sicherheitslücken oder Datenschutzverstöße **nicht** über �
    - **Projekt-Sicherheit:** `security@ellmos.ai`
    - **Umbrella-Sicherheit:** `security@open-bricks.org`
    - **Maintainer-Eskalation:** `lukas@open-bricks.org` / `support@lukasgeiger.com`
-2. **GitHub Security Advisories:** [GitHub Private Vulnerability Reporting](https://github.com/ellmos-ai/steuer-assistent/security/advisories/new) *(Hinweis: Private Vulnerability Reporting ist auf diesem Repository derzeit noch deaktiviert [`enabled: false`]; bitte nutzen Sie bis zur Freischaltung die oben genannten E-Mail-Kontakte).*
+2. **GitHub Security Advisories:** [GitHub Private Vulnerability Reporting](https://github.com/open201miles/steuer-assistent/security/advisories/new) *(Hinweis: Private Vulnerability Reporting ist auf diesem Repository derzeit noch deaktiviert [`enabled: false`]; bitte nutzen Sie bis zur Freischaltung die oben genannten E-Mail-Kontakte).*
 
 ### Verbindliche Reaktions- und Behebungsfristen (SLA — INV-LOCAL-10)
 - **Eingangsbestätigung:** Innerhalb von **48 Stunden** (`48h`).
