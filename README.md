@@ -8,11 +8,11 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform: Windows | Linux | macOS](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey.svg)](#architecture)
-[![Tests: 62 Passed](https://img.shields.io/badge/tests-62%20passed-brightgreen.svg)](#installation-and-testing)
+[![Tests: 64 passed (CI 2026-12-14)](https://img.shields.io/badge/tests-64%20passed%20%28CI%202026--12--14%29-brightgreen.svg)](#installation-and-testing)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Privacy: Offline--First](https://img.shields.io/badge/Privacy-Offline--First-green.svg)](#store-and-data-privacy)
 [![Legal: Non--Official](https://img.shields.io/badge/Status-Private--Worksheet-orange.svg)](#legal-framework-and-operating-mode)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
+[![Security: 48h response target, best effort](https://img.shields.io/badge/security-48h%20target%20%28best%20effort%29-blue.svg)](SECURITY.md)
 [![Ecosystem: ellmos--ai](https://img.shields.io/badge/ecosystem-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella: open--bricks](https://img.shields.io/badge/umbrella-open--bricks-orange.svg)](https://github.com/open-bricks)
 [![LLM-Ready: llms.txt](https://img.shields.io/badge/LLM--Ready-llms.txt-purple.svg)](llms.txt)
@@ -137,7 +137,7 @@ sequenceDiagram
 | **INV-LOCAL-07** | CSV Formula Shield | Neutralizes spreadsheet injection by prepending `'` to values starting with `=`, `+`, `-`, `@`, or `|` (including BOM/zero-width prefixes). | `test_export_is_neutral_private_bundle_and_formula_safe` |
 | **INV-LOCAL-08** | Monotonic Sequences | Receipt numbers (`B-YYYYMMDD-XXX`) are monotonic per day and never reused after deletion. | `test_numbers_are_not_reused_after_delete` |
 | **INV-LOCAL-09** | Standard Library Core | Built strictly on Python stdlib and `sqlite3`; zero external runtime dependencies. | `pyproject.toml` dependencies check |
-| **INV-LOCAL-10** | Security SLA | 48-hour response SLA, 5-business-day triage, and 30-calendar-day remediation target for vulnerability reports. | `SECURITY.md` contract tests |
+| **INV-LOCAL-10** | Security response targets | Best-effort 48-hour response, 5-business-day triage, and 30-calendar-day remediation target for vulnerability reports (no contractual SLA). | `SECURITY.md` contract tests |
 
 ## Key Features
 
@@ -235,8 +235,8 @@ At FolderHome source commit [51d5dc71](https://github.com/ellmos-ai/FolderHome/c
 
 Security and user data privacy are core design principles:
 - **Offline Guarantee**: The software never transmits telemetry, credentials, or receipts over any network interface.
-- **Reporting**: Report suspected security vulnerabilities privately to `security@ellmos.ai` and `security@open-bricks.org` (see [`SECURITY.md`](SECURITY.md) for PVR status and escalation contacts).
-- **Response SLA**: Binding **48-hour response SLA**, **5-business-day triage commitment**, and **30-calendar-day remediation target**.
+- **Reporting**: Report suspected security vulnerabilities privately via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/steuer-assistent/security/advisories/new); while that form is not enabled, use the detail-free fallback in [`SECURITY.md`](SECURITY.md). There is no monitored security mailbox.
+- **Response targets**: Best-effort **48-hour response**, **5-business-day triage**, and **30-calendar-day remediation target** (no contractual SLA).
 - Full security policy and disclosure guidelines: see [`SECURITY.md`](SECURITY.md).
 
 ## Scope and Boundaries
