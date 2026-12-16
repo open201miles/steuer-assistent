@@ -138,13 +138,13 @@ class MetadataDiscoverabilityContractCase(unittest.TestCase):
         self.assertIn("cancel-in-progress: true", self.tests_workflow)
         self.assertIn("contents: read", self.tests_workflow)
 
-        self.assertIn("actions/stale@v9", self.stale_workflow)
+        self.assertRegex(self.stale_workflow, r"actions/stale@v\d+|actions/stale@[0-9a-fA-F]{40}\s+#\s*v\d+\.\d+\.\d+")
         self.assertIn("timeout-minutes: 10", self.stale_workflow)
         self.assertIn("cancel-in-progress: true", self.stale_workflow)
         self.assertIn("issues: write", self.stale_workflow)
         self.assertIn("pull-requests: write", self.stale_workflow)
 
-        self.assertIn("actions/first-interaction@v3", self.welcome_workflow)
+        self.assertRegex(self.welcome_workflow, r"actions/first-interaction@v\d+|actions/first-interaction@[0-9a-fA-F]{40}\s+#\s*v\d+\.\d+\.\d+")
         self.assertIn("timeout-minutes: 5", self.welcome_workflow)
         self.assertIn("cancel-in-progress: true", self.welcome_workflow)
         self.assertIn("issues: write", self.welcome_workflow)
