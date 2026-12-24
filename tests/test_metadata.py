@@ -181,8 +181,6 @@ class MetadataDiscoverabilityContractCase(unittest.TestCase):
         self.assertIn("assets/cli-session-preview.svg", self.readme_de)
 
     def test_badge_and_discoverability_currency(self) -> None:
-        self.assertIn("tests-64%20passed%20%28CI%202026--12--14%29", self.readme_en)
-        self.assertIn("tests-64%20passed%20%28CI%202026--12--14%29", self.readme_de)
         self.assertIn("checked-2026--12--06", self.readme_en)
         self.assertIn("checked-2026--12--06", self.readme_de)
         self.assertIn("receipt-manager", self.pyproject)

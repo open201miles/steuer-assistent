@@ -1,5 +1,9 @@
 # Security Policy — steuer-assistent
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 `steuer-assistent` is an offline-first, local-only Python module for personal employee income-related expenses (*Werbungskosten*). It executes exclusively on local user hardware with zero network connections, zero cloud uploads, and zero third-party telemetry.
 
 ## Supported Versions
